@@ -1,0 +1,51 @@
+/* Ethereal Longing - Black Glass / Warm Crimson / Blue Violet */
+
+window {
+  /* Black glass */
+  --window-bg-color: rgb(8 7 11 / 76%);
+  --window-fg-color: #F3EEF7;
+  --view-bg-color: rgb(12 10 16 / 72%);
+  --view-fg-color: #F3EEF7;
+
+  /* Warm crimson header */
+  --headerbar-bg-color: rgb(33 21 27 / 82%);
+  --headerbar-fg-color: #F3EEF7;
+  --headerbar-backdrop-color: rgb(18 16 24 / 76%);
+  --headerbar-border-color: rgb(209 111 120 / 22%);
+  --headerbar-shade-color: rgb(8 7 11 / 40%);
+
+  /* Dark sidebar */
+  --sidebar-bg-color: rgb(18 16 24 / 68%);
+  --sidebar-fg-color: #E6DDE7;
+  --sidebar-backdrop-color: rgb(12 10 16 / 68%);
+  --sidebar-border-color: rgb(209 111 120 / 16%);
+  --sidebar-shade-color: rgb(8 7 11 / 30%);
+
+  /* Cards and dialogs */
+  --card-bg-color: rgb(33 21 27 / 78%);
+  --card-fg-color: #F3EEF7;
+  --card-shade-color: rgb(8 7 11 / 35%);
+  --dialog-bg-color: rgb(18 16 24 / 94%);
+  --dialog-fg-color: #F3EEF7;
+  --popover-bg-color: rgb(33 21 27 / 94%);
+  --popover-fg-color: #F3EEF7;
+  --popover-shade-color: rgb(8 7 11 / 35%);
+
+  /* Main accent */
+  --accent-bg-color: #C678DD;
+  --accent-fg-color: #21151B;
+
+  /* Warm details */
+  --destructive-color: #E07A86;
+  --success-color: #98C379;
+  --warning-color: #D69A78;
+
+  /* Miscellaneous */
+  --shade-color: rgb(8 7 11 / 35%);
+  --scrollbar-outline-color: #121018;
+}
+
+
+
+
+
